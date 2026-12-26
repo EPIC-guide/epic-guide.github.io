@@ -134,6 +134,7 @@ If you are not a permanent resident:
 - Otherwise, you have nothing to do, as the right amount of taxes is already deducted from your paycheck each month.
 
 The form to request a TOU is on the [Vaud website](https://www.vd.ch/themes/etat-droit-finances/impots/pour-les-employeurs/impot-a-la-source/personnes-imposees-a-la-source-sourciers/).
+You must request it in writing by March 31 of the year after the tax year (for example, by March 31, 2027 for 2026).
 Once this is done, you keep being taxed at the source, but you have to follow the procedure described below to file your taxes.
 Opting for a TOU cannot be undone. Once requested, you will have to file your taxes every year,
 so if you are not obligated to do it, you should only request one if your situation in terms of deductions will be stable long-term.
